@@ -102,32 +102,28 @@ li + li { margin-top: 6px; }
 /* Hero */
 .hero { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: 32px; align-items: center; }
 .hero-art { display: flex; justify-content: center; }
-.hero-art svg { width: min(100%, 340px); height: auto; overflow: visible; }
 @media (max-width: 760px) {
   .hero { grid-template-columns: minmax(0, 1fr); }
   .hero-art { order: -1; }
-  .hero-art svg { width: min(70%, 240px); }
 }
 .soon { margin-top: 24px; display: flex; align-items: center; gap: 10px; font-weight: 600; font-size: 15px; color: var(--ink); }
 .soon img { width: 28px; height: 28px; border-radius: 7px; box-shadow: 0 0 0 1px var(--hairline); }
 
-/* The pan scene (design/mockups/Splash.dc.html), lightly animated, never when Reduce Motion is on. */
-.pan .flame { transform-box: fill-box; transform-origin: 50% 100%; animation: flicker 2.4s ease-in-out infinite; }
-.pan .steam { transform-box: fill-box; transform-origin: 50% 100%; animation: steam 2.6s ease-out infinite both; }
-.pan .steam.late { animation-delay: 1.3s; }
-.pan .food { transform-box: fill-box; transform-origin: 50% 100%; animation: bump 3.6s ease-in-out infinite; }
-.pan .food.late { animation-delay: .25s; }
-.pan .metal { fill: var(--metal); }
-.pan .line { stroke: var(--outline); }
-.pan .handle { fill: var(--outline); }
-.pan .vapour { stroke: var(--steam); }
-@keyframes flicker { 0%, 100% { transform: scale(1, 1); } 35% { transform: scale(.95, 1.06); } 70% { transform: scale(1.04, .96); } }
-@keyframes steam { 0% { opacity: 0; transform: translateY(8px) scale(.8); } 35% { opacity: 1; } 100% { opacity: 0; transform: translateY(-16px) scale(1.15); } }
-@keyframes bump { 0%, 80%, 100% { transform: translateY(0); } 86% { transform: translateY(-5px); } 92% { transform: translateY(1px); } }
-@media (prefers-reduced-motion: reduce) {
-  .pan .flame, .pan .steam, .pan .food { animation: none; }
-  .pan .steam { opacity: 1; }
-}
+/* Hero art: the brand-red stage, a real capture of the app, two dish photos (store/photos/CREDITS.md) and the
+   little chef of the logo (store/screenshots/art/chef-parts.svg), who waves his whisk; still under Reduce Motion. */
+.hero-stage { position: relative; width: min(100%, 400px); aspect-ratio: 4 / 5; background: #B8321B; border-radius: 36px; }
+.hero-phone { position: absolute; right: 7%; top: 7%; width: 50%; height: auto; border-radius: 26px; border: 5px solid #141A16; box-shadow: 0 24px 50px rgba(20, 26, 22, .35); transform: rotate(3deg); background: #F4F5F1; }
+.hero-dish { position: absolute; width: 36%; aspect-ratio: 1; border-radius: 20px; background-size: cover; background-position: center; border: 5px solid #fff; box-shadow: 0 16px 36px rgba(20, 26, 22, .3); }
+.hero-dish.d1 { left: -7%; top: 9%; transform: rotate(-8deg); }
+.hero-dish.d2 { left: 6%; top: 40%; transform: rotate(5deg); }
+.hero-chef { position: absolute; left: -6%; bottom: 0; width: 60%; height: auto; overflow: visible; animation: chef-pop .9s cubic-bezier(.34, 1.56, .64, 1) .2s both; transform-origin: 50% 100%; }
+.hero-chef .chef-arm { transform-box: view-box; transform-origin: 690px 1050px; animation: chef-whisk 3.6s ease-in-out 1.2s infinite; }
+.hero-chef .chef-head { transform-box: view-box; transform-origin: 440px 760px; animation: chef-bob 3.6s ease-in-out 1.2s infinite; }
+@keyframes chef-pop { from { transform: translateY(35%) scale(.92); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes chef-whisk { 0%, 55%, 100% { transform: rotate(0); } 63% { transform: rotate(16deg); } 70% { transform: rotate(-26deg); } 78% { transform: rotate(8deg); } 86% { transform: rotate(-3deg); } }
+@keyframes chef-bob { 0%, 55%, 100% { transform: rotate(0); } 68% { transform: rotate(-5deg); } 80% { transform: rotate(3deg); } }
+@media (max-width: 760px) { .hero-stage { width: min(82%, 320px); } }
+@media (prefers-reduced-motion: reduce) { .hero-chef, .hero-chef .chef-arm, .hero-chef .chef-head { animation: none; } }
 
 /* Chips and markers (the app's verification markers) */
 .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
