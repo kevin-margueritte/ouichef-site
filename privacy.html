@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Confidentialité · Privacy — OuiChef</title>
+  <meta name="description" content="Politique de confidentialité de OuiChef : ce qui reste sur votre appareil, ce qui passe par le service d'import, ce qui est gardé. — OuiChef privacy policy.">
+  <meta name="theme-color" content="#F4F5F1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#141A16" media="(prefers-color-scheme: dark)">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#fr">Aller au contenu</a>
+  <header class="top">
+    <div class="wrap narrow">
+      <a class="brand" href="index.html"><img src="logo.png" alt="" width="32" height="32">OuiChef</a>
+      <nav class="langs" aria-label="Langue / Language">
+        <a href="#fr" hreflang="fr" lang="fr">Français</a>
+        <a href="#en" hreflang="en" lang="en">English</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ====================================================== FRANÇAIS -->
+    <section id="fr" lang="fr">
+      <div class="wrap narrow">
+        <h1>Politique de confidentialité</h1>
+        <p class="updated">Dernière mise à jour : 3 décembre 2026</p>
+
+        <div class="note">
+          <strong>En bref.</strong> OuiChef n'a ni compte, ni publicité, ni traceur, ni mesure d'audience. Vos recettes restent sur votre appareil. Quand vous lancez un import automatique, et seulement après votre accord donné une première fois, ce que vous avez choisi d'importer passe par notre service d'import, qui le confie à des services d'intelligence artificielle (Anthropic, Cloudflare) et n'en garde rien. Pour tenir le compte de vos recettes, le service garde, pour votre installation, un solde et l'historique des achats et des imports, sans leur contenu.
+        </div>
+
+        <h2>Qui sommes-nous</h2>
+        <p>OuiChef est édité par Kévin Margueritte, développeur indépendant établi en France (« nous »), responsable du traitement des données décrites ici. Contact : <a href="mailto:mrgueritte@gmail.com?subject=OuiChef%20%E2%80%94%20Confidentialit%C3%A9">mrgueritte@gmail.com</a>.</p>
+
+        <h2>Ce qui reste sur votre appareil</h2>
+        <p>Vos recettes, leurs images, vos notes, votre journal et les photos de vos plats, votre liste de courses, votre planning et vos réglages sont enregistrés dans l'app, sur votre appareil. Nous n'y avons pas accès. Ils ne sont pas synchronisés ; si vous sauvegardez votre appareil (iCloud ou ordinateur), iOS peut les inclure dans la sauvegarde, selon vos réglages. Supprimer l'app les efface de l'appareil.</p>
+
+        <h2>Pendant un import automatique</h2>
+        <p>Un import ne part que quand vous le lancez, et seulement avec ce que vous avez choisi :</p>
+        <ul>
+          <li><strong>Votre accord, d'abord.</strong> Avant le premier import automatique, l'app vous explique ce qui sera envoyé et à qui, et vous demande votre accord (« Accepter et importer » ou « Pas maintenant »). Vous pouvez le retirer à tout moment depuis l'écran d'achat de recettes, rubrique « Confidentialité » : l'app vous le redemandera alors avant tout nouvel envoi. Écrire une recette vous-même ne demande aucun accord, puisque rien n'est envoyé.</li>
+          <li><strong>Lire la source, sur votre appareil.</strong> Pour une page web ou une vidéo publique, votre appareil ouvre la page comme le ferait un navigateur, sans vos identifiants ni vos cookies. Le site concerné voit donc cette visite (par exemple votre adresse IP), comme pour n'importe quelle page que vous ouvrez. Pour une vidéo, la bande son est extraite et le texte affiché à l'écran est lu sur l'appareil ; la vidéo elle-même n'est jamais envoyée, et les fichiers temporaires sont effacés à la fin de l'import.</li>
+          <li><strong>Ce qui est envoyé.</strong> Selon la source : le texte (collé, ou extrait de la page web), la photo (page de livre, fiche, cahier, capture), ou, pour une vidéo courte, la bande son (réduite à ses passages parlés quand elle est surtout musicale, 5 minutes de parole au plus), la légende et le texte affiché à l'écran, avec la langue et la durée.</li>
+          <li><strong>Où ça va.</strong> Vers le service d'import de OuiChef, hébergé par Cloudflare (Cloudflare Workers). Il transmet le contenu à <strong>Anthropic</strong>, qui le lit pour structurer la recette, et, pour la voix d'une vidéo, à <strong>Cloudflare Workers AI</strong>, qui la transcrit ; la transcription est ensuite lue par Anthropic avec le reste. Seule la recette revient sur votre appareil : la transcription ne vous est pas renvoyée.</li>
+          <li><strong>Ce que notre service garde du contenu : rien.</strong> Il n'enregistre ni le texte, ni la photo, ni le son, ni la transcription, ni la recette. Ses journaux techniques ne contiennent pas ce contenu.</li>
+          <li><strong>Les prestataires</strong> (Anthropic, Cloudflare) traitent ces données pour notre compte, selon leurs propres conditions, qui peuvent prévoir une conservation limitée, par exemple pour la sécurité ou la lutte contre les abus. Ils peuvent les traiter hors de l'Union européenne, notamment aux États-Unis. Leurs politiques : <a href="https://www.anthropic.com/legal/privacy">Anthropic</a>, <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>.</li>
+        </ul>
+        <p>Une photo de cahier familial ou un message peut contenir des informations personnelles : n'importez que ce que vous acceptez d'envoyer pour cette lecture. Écrire une recette vous-même n'envoie rien.</p>
+
+        <h2>Votre installation et vos recettes achetées</h2>
+        <ul>
+          <li><strong>App Attest.</strong> À la première utilisation, l'app crée une clé dans la puce sécurisée de l'appareil et la fait certifier par Apple (App Attest). L'identifiant de cette clé identifie votre installation auprès du service, et chaque requête est signée avec elle. Ce n'est ni votre identifiant Apple, ni votre nom.</li>
+          <li><strong>Ce que le service garde pour cette installation</strong> : la clé publique et le reçu d'attestation d'Apple, la date d'inscription et celle de la dernière activité, le solde de recettes, et l'historique des mouvements : recettes offertes, recettes ajoutées par notre assistance, achats (identifiant de transaction Apple, produit, nombre de recettes, dates) et imports (date et type : texte, photo ou vidéo), <strong>sans leur contenu</strong>.</li>
+          <li><strong>Achats.</strong> Le paiement passe par Apple : nous ne voyons jamais votre moyen de paiement, votre nom ni votre adresse e-mail. Pour créditer vos recettes, l'app envoie au service la preuve d'achat signée par Apple, avec un identifiant aléatoire propre à OuiChef (enregistré dans votre trousseau iCloud), qui pourra servir plus tard à retrouver vos recettes achetées sur un nouvel appareil (cette fonction n'existe pas encore).</li>
+          <li><strong>Recettes offertes.</strong> Pour ne les offrir qu'une fois par appareil, le service peut utiliser DeviceCheck d'Apple, qui garde chez Apple deux indicateurs liés à l'appareil, sans aucune information sur vous.</li>
+          <li><strong>Limites d'usage.</strong> Pour protéger le service, des compteurs limitent le nombre de requêtes. Ils utilisent une empreinte de l'adresse IP (hachage salé, tronqué), qui expire automatiquement ; l'adresse elle-même n'est pas enregistrée. L'hébergeur peut conserver des journaux techniques selon ses propres conditions.</li>
+        </ul>
+        <p>Ces informations servent uniquement à faire fonctionner l'app (tenir votre solde, vérifier les achats, éviter les abus). Elles sont conservées tant que le service fonctionne ; vous pouvez demander leur suppression en nous écrivant.</p>
+
+        <h2>Ce que OuiChef ne fait pas</h2>
+        <ul>
+          <li>Pas de compte, pas de publicité, pas de suivi entre apps ou sites, pas de mesure d'audience, pas de SDK publicitaire ou statistique.</li>
+          <li>Nous ne vendons ni ne partageons vos données à des fins publicitaires.</li>
+          <li>Rapports de plantage : seulement ceux qu'Apple nous transmet si vous avez accepté de partager les analyses avec les développeurs (Réglages › Confidentialité et sécurité › Analyses et améliorations). L'app n'en envoie aucun elle-même.</li>
+        </ul>
+
+        <h2>Autorisations</h2>
+        <ul>
+          <li><strong>Appareil photo</strong> : photographier une page de recette ou le plat que vous venez de cuisiner. Les photos restent dans l'app ; seule une photo de recette que vous importez est envoyée, comme décrit plus haut.</li>
+          <li><strong>Photos</strong> : vous choisissez vous-même une image ou une vidéo dans le sélecteur d'iOS ; l'app ne voit que ce que vous choisissez.</li>
+          <li><strong>Notifications</strong> : les minuteurs sont programmés sur l'appareil ; aucune notification ne passe par un serveur.</li>
+        </ul>
+
+        <h2>Partage</h2>
+        <p>Un PDF ou un fichier de recette n'est créé que quand vous le demandez, sur l'appareil, et ne va que là où vous l'envoyez.</p>
+
+        <h2>Ce site</h2>
+        <p>Ce site n'utilise ni cookie, ni traceur, ni ressource externe. Il est hébergé par GitHub Pages, qui peut conserver des journaux techniques (comme l'adresse IP) pour sa sécurité. Si vous nous écrivez, votre adresse e-mail et votre message servent uniquement à vous répondre et sont supprimés sur simple demande.</p>
+
+        <h2>Vos droits</h2>
+        <p>Les traitements décrits ici reposent sur l'exécution du service que vous demandez (importer une recette, tenir votre solde) ; l'envoi de ce que vous importez aux prestataires d'intelligence artificielle repose aussi sur votre accord, que vous pouvez retirer dans l'app à tout moment. Vous pouvez demander l'accès à vos données ou leur suppression en nous écrivant. Comme il n'y a pas de compte, nous ne pouvons retrouver une installation qu'à partir d'un achat : joignez l'identifiant de commande Apple d'un de vos achats. Une installation sans achat ne contient que son solde et son historique, que nous ne pouvons pas relier à vous. Vous pouvez aussi introduire une réclamation auprès de la CNIL.</p>
+
+        <h2>Enfants</h2>
+        <p>OuiChef ne s'adresse pas spécifiquement aux enfants et ne collecte sciemment aucune donnée les concernant.</p>
+
+        <h2>Modifications</h2>
+        <p>Si cette politique change, la nouvelle version sera publiée sur cette page avec une nouvelle date. Toute nouvelle collecte sera indiquée ici et dans la section « Confidentialité de l'app » de l'App Store avant la version qui l'introduit.</p>
+
+        <h2>Contact</h2>
+        <p><a href="mailto:mrgueritte@gmail.com?subject=OuiChef%20%E2%80%94%20Confidentialit%C3%A9">mrgueritte@gmail.com</a></p>
+      </div>
+    </section>
+
+    <!-- ====================================================== ENGLISH -->
+    <section id="en" lang="en">
+      <div class="wrap narrow">
+        <span class="lang-tag">English</span>
+        <h1>Privacy Policy</h1>
+        <p class="updated">Last updated: December 3, 2026</p>
+
+        <div class="note">
+          <strong>The short version.</strong> OuiChef has no account, no ads, no trackers and no analytics. Your recipes stay on your device. When you start an automatic import, and only once you have agreed the first time, what you chose to import goes through our import service, which hands it to AI services (Anthropic, Cloudflare) and keeps none of it. To keep count of your recipes, the service keeps, for your installation, a balance and the history of purchases and imports, without their content.
+        </div>
+
+        <h2>Who we are</h2>
+        <p>OuiChef is published by Kévin Margueritte, an independent developer based in France ("we"), who is the controller of the data described here. Contact: <a href="mailto:mrgueritte@gmail.com?subject=OuiChef%20%E2%80%94%20Privacy">mrgueritte@gmail.com</a>.</p>
+
+        <h2>What stays on your device</h2>
+        <p>Your recipes, their pictures, your notes, your journal and dish photos, your grocery list, your plan and your settings are stored in the app, on your device. We have no access to them. They are not synced; if you back up your device (iCloud or a computer), iOS may include them in the backup, depending on your settings. Deleting the app erases them from the device.</p>
+
+        <h2>During an automatic import</h2>
+        <p>An import only starts when you start it, and only with what you chose:</p>
+        <ul>
+          <li><strong>Your agreement first.</strong> Before the first automatic import, the app explains what will be sent and to whom, and asks for your agreement ("Agree and import" or "Not now"). You can withdraw it at any time from the screen where you buy recipes, under "Privacy": the app will then ask again before sending anything. Writing a recipe yourself needs no agreement, since nothing is sent.</li>
+          <li><strong>Reading the source, on your device.</strong> For a web page or a public video, your device opens the page as a browser would, without your credentials or cookies. That site therefore sees the visit (for example your IP address), as with any page you open. For a video, the soundtrack is extracted and the on-screen text is read on the device; the video itself is never sent, and temporary files are deleted at the end of the import.</li>
+          <li><strong>What is sent.</strong> Depending on the source: the text (pasted, or extracted from the web page), the photo (cookbook page, recipe card, notebook, screenshot), or, for a short video, the soundtrack (cut down to its spoken parts when it is mostly music, 5 minutes of speech at most), the caption and the on-screen text, with the language and the duration.</li>
+          <li><strong>Where it goes.</strong> To OuiChef's import service, hosted by Cloudflare (Cloudflare Workers). It passes the content to <strong>Anthropic</strong>, which reads it to structure the recipe, and, for the voice of a video, to <strong>Cloudflare Workers AI</strong>, which transcribes it; Anthropic then reads the transcript along with the rest. Only the recipe comes back to your device: the transcript is not sent back to you.</li>
+          <li><strong>What our service keeps of the content: nothing.</strong> It stores no text, photo, audio, transcript or recipe. Its technical logs do not contain that content.</li>
+          <li><strong>The providers</strong> (Anthropic, Cloudflare) process this data on our behalf, under their own terms, which may include limited retention, for example for security or abuse prevention. They may process it outside the European Union, including in the United States. Their policies: <a href="https://www.anthropic.com/legal/privacy">Anthropic</a>, <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>.</li>
+        </ul>
+        <p>A photo of a family notebook or a message can contain personal information: only import what you are happy to send for this reading. Writing a recipe yourself sends nothing.</p>
+
+        <h2>Your installation and purchased recipes</h2>
+        <ul>
+          <li><strong>App Attest.</strong> On first use, the app creates a key in the device's secure chip and has Apple certify it (App Attest). This key's identifier identifies your installation to the service, and every request is signed with it. It is not your Apple ID or your name.</li>
+          <li><strong>What the service keeps for this installation</strong>: the public key and Apple's attestation receipt, the sign-up date and the date of last activity, the recipe balance, and the history of movements: recipes on us, recipes added by our support, purchases (Apple transaction identifier, product, number of recipes, dates) and imports (date and type: text, photo or video), <strong>without their content</strong>.</li>
+          <li><strong>Purchases.</strong> Payment goes through Apple: we never see your payment method, your name or your email address. To add your recipes, the app sends the service Apple's signed proof of purchase, with a random identifier specific to OuiChef (stored in your iCloud Keychain), which may later be used to recover your purchased recipes on a new device (this isn't available yet).</li>
+          <li><strong>Recipes on us.</strong> To offer them only once per device, the service may use Apple's DeviceCheck, which keeps two flags tied to the device at Apple, with no information about you.</li>
+          <li><strong>Usage limits.</strong> To protect the service, counters limit the number of requests. They use a keyed, truncated hash of the IP address that expires automatically; the address itself is not stored. The host may keep technical logs under its own terms.</li>
+        </ul>
+        <p>This information is only used to run the app (keep your balance, verify purchases, prevent abuse). It is kept for as long as the service operates; you can ask for its deletion by writing to us.</p>
+
+        <h2>What OuiChef doesn't do</h2>
+        <ul>
+          <li>No account, no ads, no tracking across apps or websites, no analytics, no advertising or analytics SDK.</li>
+          <li>We don't sell or share your data for advertising.</li>
+          <li>Crash reports: only those Apple passes on if you agreed to share analytics with developers (Settings › Privacy &amp; Security › Analytics &amp; Improvements). The app sends none itself.</li>
+        </ul>
+
+        <h2>Permissions</h2>
+        <ul>
+          <li><strong>Camera</strong>: photograph a recipe page or the dish you just cooked. Photos stay in the app; only a recipe photo you import is sent, as described above.</li>
+          <li><strong>Photos</strong>: you pick an image or a video yourself in the iOS picker; the app only sees what you pick.</li>
+          <li><strong>Notifications</strong>: timers are scheduled on the device; no notification goes through a server.</li>
+        </ul>
+
+        <h2>Sharing</h2>
+        <p>A PDF or a recipe file is only created when you ask for it, on the device, and only goes where you send it.</p>
+
+        <h2>This website</h2>
+        <p>This site uses no cookies, no trackers and no external resources. It is hosted by GitHub Pages, which may keep technical logs (such as IP addresses) for security. If you email us, your address and message are only used to reply and are deleted on request.</p>
+
+        <h2>Your rights</h2>
+        <p>The processing described here is based on providing the service you ask for (importing a recipe, keeping your balance); sending what you import to the AI providers is also based on your agreement, which you can withdraw in the app at any time. You can ask to access or delete your data by emailing us. As there is no account, we can only find an installation from a purchase: include the Apple order ID of one of your purchases. An installation with no purchase only holds its balance and history, which we cannot link to you. You can also lodge a complaint with your data protection authority (in France, the CNIL).</p>
+
+        <h2>Children</h2>
+        <p>OuiChef is not directed at children and does not knowingly collect data about them.</p>
+
+        <h2>Changes</h2>
+        <p>If this policy changes, the new version will be published on this page with a new date. Any new collection will be stated here and in the App Store "App Privacy" section before the version that introduces it.</p>
+
+        <h2>Contact</h2>
+        <p><a href="mailto:mrgueritte@gmail.com?subject=OuiChef%20%E2%80%94%20Privacy">mrgueritte@gmail.com</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap narrow">
+      <span>© 2026 Kévin Margueritte</span>
+      <nav aria-label="Liens / Links">
+        <a href="index.html#fr" lang="fr">Accueil</a>
+        <a href="terms.html#fr" lang="fr">Conditions</a>
+        <a href="support.html#fr" lang="fr">Assistance</a>
+        <a href="index.html#en" lang="en">Home</a>
+        <a href="terms.html#en" lang="en">Terms</a>
+        <a href="support.html#en" lang="en">Support</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
